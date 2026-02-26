@@ -1,0 +1,29 @@
+{
+  "name": "ax-mcpjam",
+  "version": "0.1.0",
+  "description": "Lightweight MCP shell toolkit for agent environments — no context bloat, works anywhere bash runs",
+  "type": "module",
+  "scripts": {
+    "setup": "bash setup.sh"
+  },
+  "dependencies": {
+    "@mcpjam/sdk": "latest"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agents",
+    "ai-agents",
+    "mcpjam",
+    "shell",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ax-platform/ax-mcpjam.git"
+  }
+}
